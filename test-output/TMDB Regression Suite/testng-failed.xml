@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [TMDB Regression Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Regression Tests(failed)">
+    <classes>
+      <class name="com.tmdb.automation.tests.ui.HomePageUITest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="validateTrendingPagePagination"/>
+          <include name="validatePopularPagePagination"/>
+          <include name="validateNewPagePagination"/>
+          <include name="validateTopRatedPagePagination"/>
+        </methods>
+      </class> <!-- com.tmdb.automation.tests.ui.HomePageUITest -->
+      <class name="com.tmdb.automation.tests.api.HomeRouteAPITest">
+        <methods>
+          <include name="validatePopularRoute"/>
+        </methods>
+      </class> <!-- com.tmdb.automation.tests.api.HomeRouteAPITest -->
+    </classes>
+  </test> <!-- Regression Tests(failed) -->
+</suite> <!-- Failed suite [TMDB Regression Suite] -->

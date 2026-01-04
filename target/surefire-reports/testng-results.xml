@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-04T18:15:21 IST" name="TMDB Automation Suite" finished-at="2026-01-04T18:15:52 IST" duration-ms="30923">
+    <groups>
+    </groups>
+    <test started-at="2026-01-04T18:15:21 IST" name="UI and API Tests" finished-at="2026-01-04T18:15:52 IST" duration-ms="30923">
+      <class name="com.tmdb.automation.tests.api.ApiTest">
+        <test-method signature="verifyHomeEndpoint()[pri:0, instance:com.tmdb.automation.tests.api.ApiTest@6e16b8b5]" started-at="2026-01-04T18:15:50 IST" name="verifyHomeEndpoint" description="Verify HOME endpoint returns valid HTML response" finished-at="2026-01-04T18:15:51 IST" duration-ms="1198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomeEndpoint -->
+        <test-method signature="verifyTrendingEndpoint()[pri:0, instance:com.tmdb.automation.tests.api.ApiTest@6e16b8b5]" started-at="2026-01-04T18:15:51 IST" name="verifyTrendingEndpoint" description="Verify TRENDING route is client-side only" finished-at="2026-01-04T18:15:52 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTrendingEndpoint -->
+      </class> <!-- com.tmdb.automation.tests.api.ApiTest -->
+      <class name="com.tmdb.automation.tests.ui.SearchTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.tmdb.automation.tests.ui.SearchTest@592e843a]" started-at="2026-01-04T18:15:29 IST" name="setUp" finished-at="2026-01-04T18:15:31 IST" duration-ms="2075" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchWithInvalidMovieName()[pri:0, instance:com.tmdb.automation.tests.ui.SearchTest@592e843a]" started-at="2026-01-04T18:15:31 IST" name="searchWithInvalidMovieName" description="Verify movie search displays no results for an invalid movie title" finished-at="2026-01-04T18:15:34 IST" duration-ms="2707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchWithInvalidMovieName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.tmdb.automation.tests.ui.SearchTest@592e843a]" started-at="2026-01-04T18:15:34 IST" name="tearDown" finished-at="2026-01-04T18:15:34 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.tmdb.automation.tests.ui.SearchTest@592e843a]" started-at="2026-01-04T18:15:34 IST" name="setUp" finished-at="2026-01-04T18:15:36 IST" duration-ms="2109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchWithValidMovieName()[pri:0, instance:com.tmdb.automation.tests.ui.SearchTest@592e843a]" started-at="2026-01-04T18:15:36 IST" name="searchWithValidMovieName" description="Verify movie search displays results for a valid movie title" finished-at="2026-01-04T18:15:39 IST" duration-ms="2738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchWithValidMovieName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.tmdb.automation.tests.ui.SearchTest@592e843a]" started-at="2026-01-04T18:15:39 IST" name="tearDown" finished-at="2026-01-04T18:15:39 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.tmdb.automation.tests.ui.SearchTest -->
+      <class name="com.tmdb.automation.tests.ui.FilterTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.tmdb.automation.tests.ui.FilterTest@482d776b]" started-at="2026-01-04T18:15:21 IST" name="setUp" finished-at="2026-01-04T18:15:25 IST" duration-ms="4338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFilters()[pri:0, instance:com.tmdb.automation.tests.ui.FilterTest@482d776b]" started-at="2026-01-04T18:15:25 IST" name="testFilters" description="Verify filtering by category, type, genre, year, rating and search" finished-at="2026-01-04T18:15:29 IST" duration-ms="3517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFilters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.tmdb.automation.tests.ui.FilterTest@482d776b]" started-at="2026-01-04T18:15:29 IST" name="tearDown" finished-at="2026-01-04T18:15:29 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.tmdb.automation.tests.ui.FilterTest -->
+      <class name="com.tmdb.automation.tests.ui.NegativeTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.tmdb.automation.tests.ui.NegativeTest@423e4cbb]" started-at="2026-01-04T18:15:42 IST" name="setUp" finished-at="2026-01-04T18:15:44 IST" duration-ms="2174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidRatingSelection()[pri:0, instance:com.tmdb.automation.tests.ui.NegativeTest@423e4cbb]" started-at="2026-01-04T18:15:44 IST" name="testInvalidRatingSelection" description="Verify invalid rating selection is blocked" finished-at="2026-01-04T18:15:44 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidRatingSelection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.tmdb.automation.tests.ui.NegativeTest@423e4cbb]" started-at="2026-01-04T18:15:44 IST" name="tearDown" finished-at="2026-01-04T18:15:45 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.tmdb.automation.tests.ui.NegativeTest@423e4cbb]" started-at="2026-01-04T18:15:45 IST" name="setUp" finished-at="2026-01-04T18:15:47 IST" duration-ms="2013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidSlug()[pri:0, instance:com.tmdb.automation.tests.ui.NegativeTest@423e4cbb]" started-at="2026-01-04T18:15:47 IST" name="testInvalidSlug" description="Verify invalid URL slug is handled" finished-at="2026-01-04T18:15:47 IST" duration-ms="401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidSlug -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.tmdb.automation.tests.ui.NegativeTest@423e4cbb]" started-at="2026-01-04T18:15:47 IST" name="tearDown" finished-at="2026-01-04T18:15:47 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.tmdb.automation.tests.ui.NegativeTest@423e4cbb]" started-at="2026-01-04T18:15:47 IST" name="setUp" finished-at="2026-01-04T18:15:49 IST" duration-ms="2051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidYear()[pri:0, instance:com.tmdb.automation.tests.ui.NegativeTest@423e4cbb]" started-at="2026-01-04T18:15:49 IST" name="testInvalidYear" description="Verify invalid year does not affect results" finished-at="2026-01-04T18:15:50 IST" duration-ms="850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidYear -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.tmdb.automation.tests.ui.NegativeTest@423e4cbb]" started-at="2026-01-04T18:15:50 IST" name="tearDown" finished-at="2026-01-04T18:15:50 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.tmdb.automation.tests.ui.NegativeTest -->
+      <class name="com.tmdb.automation.tests.ui.PaginationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.tmdb.automation.tests.ui.PaginationTest@1d1f7216]" started-at="2026-01-04T18:15:39 IST" name="setUp" finished-at="2026-01-04T18:15:41 IST" duration-ms="2054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPagination()[pri:0, instance:com.tmdb.automation.tests.ui.PaginationTest@1d1f7216]" started-at="2026-01-04T18:15:41 IST" name="testPagination" description="Verify pagination Next button navigates to next page" finished-at="2026-01-04T18:15:42 IST" duration-ms="1240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPagination -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.tmdb.automation.tests.ui.PaginationTest@1d1f7216]" started-at="2026-01-04T18:15:42 IST" name="tearDown" finished-at="2026-01-04T18:15:42 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.tmdb.automation.tests.ui.PaginationTest -->
+    </test> <!-- UI and API Tests -->
+  </suite> <!-- TMDB Automation Suite -->
+</testng-results>

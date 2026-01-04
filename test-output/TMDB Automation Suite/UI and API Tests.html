@@ -1,0 +1,125 @@
+<html>
+<head>
+<title>TestNG:  UI and API Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>UI and API Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>9/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sun Jan 04 17:43:03 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>30 seconds (30448 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.tmdb.automation.tests.ui.PaginationTest.testPagination()'><b>testPagination</b><br>Test class: com.tmdb.automation.tests.ui.PaginationTest<br>Test method: Verify pagination Next button navigates to next page</td>
+<td></td>
+<td>1</td>
+<td>com.tmdb.automation.tests.ui.PaginationTest@7d373bcf</td></tr>
+<tr>
+<td title='com.tmdb.automation.tests.ui.NegativeTest.testInvalidSlug()'><b>testInvalidSlug</b><br>Test class: com.tmdb.automation.tests.ui.NegativeTest<br>Test method: Verify invalid URL slug is handled</td>
+<td></td>
+<td>0</td>
+<td>com.tmdb.automation.tests.ui.NegativeTest@6d6bc158</td></tr>
+<tr>
+<td title='com.tmdb.automation.tests.ui.NegativeTest.testInvalidYear()'><b>testInvalidYear</b><br>Test class: com.tmdb.automation.tests.ui.NegativeTest<br>Test method: Verify invalid year does not affect results</td>
+<td></td>
+<td>0</td>
+<td>com.tmdb.automation.tests.ui.NegativeTest@6d6bc158</td></tr>
+<tr>
+<td title='com.tmdb.automation.tests.ui.NegativeTest.testInvalidRatingSelection()'><b>testInvalidRatingSelection</b><br>Test class: com.tmdb.automation.tests.ui.NegativeTest<br>Test method: Verify invalid rating selection is blocked</td>
+<td></td>
+<td>0</td>
+<td>com.tmdb.automation.tests.ui.NegativeTest@6d6bc158</td></tr>
+<tr>
+<td title='com.tmdb.automation.tests.ui.SearchTest.searchWithInvalidMovieName()'><b>searchWithInvalidMovieName</b><br>Test class: com.tmdb.automation.tests.ui.SearchTest<br>Test method: Verify movie search displays no results for an invalid movie title</td>
+<td></td>
+<td>2</td>
+<td>com.tmdb.automation.tests.ui.SearchTest@352c308</td></tr>
+<tr>
+<td title='com.tmdb.automation.tests.api.ApiTest.verifyTrendingEndpoint()'><b>verifyTrendingEndpoint</b><br>Test class: com.tmdb.automation.tests.api.ApiTest<br>Test method: Verify TRENDING route is client-side only</td>
+<td></td>
+<td>0</td>
+<td>com.tmdb.automation.tests.api.ApiTest@5dda6f9</td></tr>
+<tr>
+<td title='com.tmdb.automation.tests.api.ApiTest.verifyHomeEndpoint()'><b>verifyHomeEndpoint</b><br>Test class: com.tmdb.automation.tests.api.ApiTest<br>Test method: Verify HOME endpoint returns valid HTML response</td>
+<td></td>
+<td>1</td>
+<td>com.tmdb.automation.tests.api.ApiTest@5dda6f9</td></tr>
+<tr>
+<td title='com.tmdb.automation.tests.ui.FilterTest.testFilters()'><b>testFilters</b><br>Test class: com.tmdb.automation.tests.ui.FilterTest<br>Test method: Verify filtering by category, type, genre, year, rating and search</td>
+<td></td>
+<td>3</td>
+<td>com.tmdb.automation.tests.ui.FilterTest@7e0aadd0</td></tr>
+<tr>
+<td title='com.tmdb.automation.tests.ui.SearchTest.searchWithValidMovieName()'><b>searchWithValidMovieName</b><br>Test class: com.tmdb.automation.tests.ui.SearchTest<br>Test method: Verify movie search displays results for a valid movie title</td>
+<td></td>
+<td>3</td>
+<td>com.tmdb.automation.tests.ui.SearchTest@352c308</td></tr>
+</table><p>
+</body>
+</html>
