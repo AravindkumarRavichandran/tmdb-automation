@@ -24,6 +24,7 @@ public class HomePage {
     private By loadingSpinner = By.cssSelector(".loading");
     private By searchBox = By.xpath("//input[@name='search']");
     private String ratingStar = "//ul[@class='rc-rate']//div[@role='radio' and @aria-posinset='%s']";
+    private String selectedRatingStar = "//ul[@class='rc-rate']//div[@role='radio' and @aria-posinset='%s' and @aria-checked='true']";
 
 
     public HomePage(WebDriver driver) {
@@ -99,9 +100,8 @@ public class HomePage {
 
     public boolean isRatingApplied(int stars) {
         try {
-            WebElement selectedStar = driver.findElement(
-                    By.xpath("//ul[@class='rc-rate']//div[@role='radio' and @aria-posinset='" + stars + "' and @aria-checked='true']")
-            );
+        	String ratingsXpath = String.format(selectedRatingStar, stars);
+            WebElement selectedStar = driver.findElement(By.xpath(ratingsXpath));
             return selectedStar.isDisplayed();
         } catch (NoSuchElementException e) {
             return false;
@@ -113,7 +113,7 @@ public class HomePage {
         search.clear();
         search.sendKeys(movieName);
         search.sendKeys(Keys.ENTER);
-        waitForResults(); // spinner + pagination
+        waitForResults();
     }
 
     public int getSearchResultCount() throws InterruptedException {
